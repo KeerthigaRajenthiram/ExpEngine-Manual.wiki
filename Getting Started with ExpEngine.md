@@ -52,7 +52,7 @@ To configure and prepare **ExpEngine**, follow these steps:
    - Update the `credentials.py` file with necessary credentials for proactive usage.
 
 
-## Step 4: Running ExpEngine
+## Step 3: Running ExpEngine
 
 To run **ExpEngine**, follow these steps:
 
@@ -81,12 +81,10 @@ To run **ExpEngine**, follow these steps:
      python exp_engine.py
      ```
 
-## Step 5: Verify the Output
+## Step 4: Verify the Output
 
 Ensure that the **ExpEngine** is functioning correctly and producing the desired results as below.
 
 //add a screenshot 
-
-aa
 
 
