@@ -1,5 +1,3 @@
-# Getting Started with ExpEngine
-
 To get started with the **Experimentation Engine (ExpEngine)**, follow the steps below to set up your environment and begin writing your experiment specifications.
 
 ## Step 1: Clone the ExpEngine Repository
