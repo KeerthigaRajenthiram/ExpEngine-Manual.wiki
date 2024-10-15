@@ -33,9 +33,7 @@ space S2 of TrainModel_RNN {
     }
 }
 ```
-> **Note:** We refer to these different task variants as *fully determined workflows*. Each variant represents a distinct, fully defined workflow configuration based on the specific task implementation.
 
- 
 ## Step 3: Full Code Example
 Below is the full code for a parametric variant experiment. You can copy and paste this code into the `parametric_variant_experiment.xxp` file to get started:
 
