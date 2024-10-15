@@ -10,7 +10,7 @@ To start working with the DSL editor for writing your experiment specifications,
 ## Step 2: Create a New File
  Create a new file called `example1` by clicking on the "New File" icon as shown in the image below.
 
- ![](image-placeholder)
+
  
 ## Step 3: Understanding the Syntax
 
@@ -45,6 +45,7 @@ The workflow defines the main workflow for the experiment.
 ```
    configure task Task1 {
     implementation "task-library.Task1";
+    dependency "tasks/src/**";
   }
 ```
 ### 6. **Input/Output Data**
@@ -54,7 +55,22 @@ Specify the input and output data for tasks.
   define output data ExampleOutput;
 ```
 
-### 7. **Experiment Specification**
+### 7. **Input/Output Data**
+Specify the input and output data for tasks.
+```
+  configure data ExampleInput {
+    path "datasets/example-input/**";
+  }
+```
+
+### 8. **Data Connections**
+  Define how data are connected to the tasks.
+```
+  InputData --> Task1.InputData;
+  Task2.OutputData --> OutputData;
+```
+
+### 9. **Experiment Specification**
 The experiment block defines the control for your experiment interms of spaces and events.
 ```
   experiment EXP {
