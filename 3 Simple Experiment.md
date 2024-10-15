@@ -1,13 +1,13 @@
 
 In this section, we will guide you through a simple example of creating and running an experiment using ExpEngine.
 
-## Step 1: Create a New Directory
- Create a new file called `simple_experiment` by clicking on the "New File" icon as shown in the image below.
+## Step 1: Create a New File
+ Create a new file called `simple_experiment.xxp` by clicking on the "New File" icon as shown in the image below.
 
  ![](image-placeholder)
  
 ## Step 2: Full Code Example
-Below is the full code for a simple experiment. You can copy and paste this code into the DSL editor to get started:
+Below is the full code for a simple experiment. You can copy and paste this code into the `simple_experiment.xxp` file to get started:
 
 ```
 package SimpleExperiment;
@@ -22,27 +22,23 @@ workflow simple_main {
 
 START -> ReadData -> Preprocessing -> TrainModel -> EvaluateModel -> END;
 
-  configure task Task1 {
-    implementation "testcase_task_library.Testcase_task1";
-  }
-
   cconfigure task ReadData {
     implementation "task_library.ReadData"; 
     dependency "tasks/ReadData/**";  
   }
 
   configure task Preprocessing {
-    implementation "task_library.ReadData"; 
+    implementation "task_library.Preprocessing"; 
     dependency "tasks/Preprocessing/**";  
   }
 
   configure task TrainModel {
-   implementation "task_library.ReadData"; 
-    dependency "tasks/TrainModel/**";  
+   implementation "task_library.TrainModel"; 
+   dependency "tasks/TrainModel/**";  
   }
 
   configure task EvaluateModel {
-    implementation "task_library.ReadData"; 
+    implementation "task_library.EvaluateModel"; 
     dependency "tasks/EvaluateModel/**";
   }
 
@@ -64,16 +60,12 @@ START -> ReadData -> Preprocessing -> TrainModel -> EvaluateModel -> END;
 
 experiment EXP {
   control {
-     S1 -> E1;
+     S1;
   }
    
-   space S1 of test_case_main {
+   space S1 of simple_main {
        strategy singlerun;
    } 
-   
-   event E1 {
-        type automated;
-        task check(average, "accuracy", ">80", S1);
-   }
+
 }
 ```
