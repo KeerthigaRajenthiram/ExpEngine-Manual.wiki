@@ -5,7 +5,7 @@ To get started with the **Experimentation Engine (ExpEngine)**, follow the steps
 First, you need to clone the ExpEngine repository to your local machine. Open your terminal and run the following command:
 
 ```bash
-git clone https://github.com/KeerthigaRajenthiram/ExpEngine-Manual.git
+git clone https://github.com/KeerthigaRajenthiram/ExpEngine-Manual.git - this has to be changed
 ```
 
 
