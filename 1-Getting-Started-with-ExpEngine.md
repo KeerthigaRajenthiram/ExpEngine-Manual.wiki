@@ -36,20 +36,14 @@ To configure and prepare **ExpEngine**, follow these steps:
      pip install textx
      ```
 
-4. **Install matplotlib:**
-   - Install matplotlib for generating plots (optional but recommended).
-     ```bash
-     pip install matplotlib
-     ```
-
-5. **Install proactive:**
+4. **Install proactive:**
    - Install proactive for experiment execution.
      ```bash
      pip install proactive
      ```
 
-6. **Change the proactive credentials in credentials.py:**
-   - Update the `credentials.py` file with necessary credentials for proactive usage.
+5. **Change the proactive credentials in credentials.py:**
+   - Update the `credentials.py` file with the necessary credentials for proactive usage.
 
 
 ## Step 3: Running ExpEngine
